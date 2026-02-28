@@ -3,15 +3,19 @@
   "WorkspaceRootPath": "C:\\Users\\Orgatka\\source\\repos\\Login\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\pages\\registrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\pages\\registrationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|c:\\users\\orgatka\\source\\repos\\login\\login\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|c:\\users\\orgatka\\source\\repos\\login\\login\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\pages\\registrationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
@@ -19,15 +23,11 @@
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|c:\\users\\orgatka\\source\\repos\\login\\login\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|c:\\users\\orgatka\\source\\repos\\login\\login\\models\\userdb.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\models\\userdb.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\models\\userdb.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|c:\\users\\orgatka\\source\\repos\\login\\login\\models\\userdb.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\models\\userdb.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\models\\userdb.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
@@ -39,7 +39,7 @@
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|c:\\users\\orgatka\\source\\repos\\login\\login\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -47,7 +47,7 @@
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|c:\\users\\orgatka\\source\\repos\\login\\login\\classes\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|C:\\Users\\Orgatka\\source\\repos\\Login\\login\\classes\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4B1D88F0-69B6-46D8-B565-5948708E70D4}|Login\\Login.csproj|solutionrelative:login\\classes\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -74,7 +74,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
@@ -86,8 +86,7 @@
               "RelativeToolTip": "Login\\Models\\UserDB.Context.tt",
               "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-02-28T09:43:48.972Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T09:43:48.972Z"
             },
             {
               "$type": "Document",
@@ -99,8 +98,7 @@
               "RelativeToolTip": "Login\\Windows\\LoginWindow.xaml.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T09:34:31.023Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T09:34:31.023Z"
             },
             {
               "$type": "Document",
@@ -112,33 +110,31 @@
               "RelativeToolTip": "Login\\Classes\\CurrentUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T09:15:41.348Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T09:15:41.348Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Pages\\LoginPage.xaml.cs",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Pages\\LoginPage.xaml.cs",
               "RelativeDocumentMoniker": "Login\\Pages\\LoginPage.xaml.cs",
               "ToolTip": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Pages\\LoginPage.xaml.cs",
               "RelativeToolTip": "Login\\Pages\\LoginPage.xaml.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAIAwwCcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCIAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-28T09:15:14.923Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "LoginPage.xaml",
               "DocumentMoniker": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Pages\\LoginPage.xaml",
               "RelativeDocumentMoniker": "Login\\Pages\\LoginPage.xaml",
               "ToolTip": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Pages\\LoginPage.xaml",
               "RelativeToolTip": "Login\\Pages\\LoginPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-28T09:13:29.78Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T09:13:29.78Z"
             },
             {
               "$type": "Document",
@@ -150,8 +146,7 @@
               "RelativeToolTip": "Login\\Models\\UserDB.Context.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T09:07:50.913Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T09:07:50.913Z"
             },
             {
               "$type": "Document",
@@ -162,8 +157,7 @@
               "ToolTip": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Models\\UserDB.edmx [Diagram1]",
               "RelativeToolTip": "Login\\Models\\UserDB.edmx [Diagram1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
-              "WhenOpened": "2026-02-28T09:05:47.162Z",
-              "EditorCaption": " [Diagram1]"
+              "WhenOpened": "2026-02-28T09:05:47.162Z"
             },
             {
               "$type": "Document",
@@ -175,8 +169,7 @@
               "RelativeToolTip": "Login\\App.config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-02-28T09:05:13.567Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T09:05:13.567Z"
             },
             {
               "$type": "Document",
@@ -192,13 +185,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "RegistrationPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Pages\\RegistrationPage.xaml.cs",
               "RelativeDocumentMoniker": "Login\\Pages\\RegistrationPage.xaml.cs",
               "ToolTip": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Pages\\RegistrationPage.xaml.cs",
               "RelativeToolTip": "Login\\Pages\\RegistrationPage.xaml.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAkwB8AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wDQAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-28T08:51:02.221Z",
               "EditorCaption": ""
@@ -213,8 +206,7 @@
               "RelativeToolTip": "Login\\Classes\\PasswordHasher.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAgwBAAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T08:46:16.698Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T08:46:16.698Z"
             },
             {
               "$type": "Document",
@@ -226,12 +218,11 @@
               "RelativeToolTip": "Login\\Classes\\DB.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T08:45:01.615Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T08:45:01.615Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "RegistrationPage.xaml",
               "DocumentMoniker": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Pages\\RegistrationPage.xaml",
               "RelativeDocumentMoniker": "Login\\Pages\\RegistrationPage.xaml",
@@ -250,20 +241,18 @@
               "ToolTip": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\Windows\\LoginWindow.xaml",
               "RelativeToolTip": "Login\\Windows\\LoginWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-28T08:33:53.744Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T08:33:53.744Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Login\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\Orgatka\\source\\repos\\Login\\Login\\MainWindow.xaml",
               "RelativeToolTip": "Login\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-28T08:33:27.257Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T08:33:27.257Z"
             },
             {
               "$type": "Document",
@@ -275,8 +264,7 @@
               "RelativeToolTip": "Login\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T08:33:26.356Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-28T08:33:26.356Z"
             }
           ]
         }

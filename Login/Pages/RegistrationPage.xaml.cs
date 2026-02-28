@@ -32,14 +32,26 @@ namespace Login.Pages
             if (string.IsNullOrWhiteSpace(Login.Text))
             {
                 MessageBox.Show("Ввведите Логин", "Уведомление", MessageBoxButton.OK, MessageBoxImage.Information);
+                return;
             }
             if (string.IsNullOrWhiteSpace(Password.Text))
             {
                 MessageBox.Show("Ввведите Пароль", "Уведомление", MessageBoxButton.OK, MessageBoxImage.Information);
+                return;
             }
             if (Password.Text != RetryPassword.Text)
             {
-                MessageBox.Show("Пароль должен совпадать", "Уведомление", MessageBoxButton.OK, MessageBoxImage.Information);
+                MessageBox.Show("Пароль должен совпадать", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+                return;
+            }
+            var users = DB.context.User.ToList();
+            foreach (var _user in users)
+            {
+                if(_user.Login == Login.Text)
+                {
+                    MessageBox.Show("Пользователь с таким логином уже существует", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
             }
 
             User user = new User();
